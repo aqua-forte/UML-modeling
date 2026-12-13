@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xmi:XMI xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1">
+  <uml:Model xmi:type="uml:Model" xmi:id="model_uis" name="UniversityInformationSystem">
+    <packagedElement xmi:type="uml:Package" xmi:id="pkg_domain" name="UniversitySystem">
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_AdministrativeEmployee" name="AdministrativeEmployee">
+        <generalization xmi:type="uml:Generalization" xmi:id="gen_AdministrativeEmployee_Employee" general="cls_Employee"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_AdministrativeEmployee_AdministrativeEmployee_0" name="AdministrativeEmployee" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_AdministrativeEmployee_GetRole_1" name="GetRole" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_AdministrativeEmployee_PerformAdminDuty_2" name="PerformAdminDuty" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Course" name="Course">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Course_id" name="id" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Course_name" name="name" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Course_hours" name="hours" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Course_lecturers" name="lecturers" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Course_Course_0" name="Course" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Course_AddLecturer_1" name="AddLecturer" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Course_GetLecturers_2" name="GetLecturers" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Employee" name="Employee" isAbstract="true">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Employee_ssNo" name="ssNo" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Employee_name" name="name" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Employee_email" name="email" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Employee_counter" name="counter" visibility="public" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Employee_Employee_0" name="Employee" visibility="protected"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Employee_GetTotalEmployeesCount_1" name="GetTotalEmployeesCount" visibility="public" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Employee_GetInfo_2" name="GetInfo" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Employee_GetRole_3" name="GetRole" visibility="public" isAbstract="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Employee_ToString_4" name="ToString" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Faculty" name="Faculty">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Faculty_name" name="name" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Faculty_dean" name="dean" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Faculty_institutes" name="institutes" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Faculty_Faculty_0" name="Faculty" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Faculty_SetDean_1" name="SetDean" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Faculty_CreateInstitute_2" name="CreateInstitute" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Faculty_GetInstitutes_3" name="GetInstitutes" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Faculty_PrintFacultyReport_4" name="PrintFacultyReport" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Institute" name="Institute">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Institute_name" name="name" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Institute_address" name="address" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Institute_researchAssociates" name="researchAssociates" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Institute_Institute_0" name="Institute" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Institute_AddResearchAssociate_1" name="AddResearchAssociate" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Institute_FindAssociateBySsNo_2" name="FindAssociateBySsNo" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Institute_GetResearchAssociates_3" name="GetResearchAssociates" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Lecturer" name="Lecturer">
+        <generalization xmi:type="uml:Generalization" xmi:id="gen_Lecturer_ResearchAssociate" general="cls_ResearchAssociate"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Lecturer_courses" name="courses" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Lecturer_Lecturer_0" name="Lecturer" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Lecturer_GetRole_1" name="GetRole" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Lecturer_AssignCourse_2" name="AssignCourse" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Lecturer_RemoveCourse_3" name="RemoveCourse" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Lecturer_GetCourses_4" name="GetCourses" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Lecturer_GetTeachingLoadHours_5" name="GetTeachingLoadHours" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Participation" name="Participation">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Participation_hours" name="hours" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Participation_associate" name="associate" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Participation_project" name="project" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Participation_Participation_0" name="Participation" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Participation_UpdateHours_1" name="UpdateHours" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Program" name="Program">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Program_university" name="university" visibility="private" isStatic="true"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Program_allAssociates" name="allAssociates" visibility="private" isStatic="true"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Program_allProjects" name="allProjects" visibility="private" isStatic="true"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Program_allCourses" name="allCourses" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_Main_0" name="Main" visibility="public" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_SeedInitialData_1" name="SeedInitialData" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_RunDemoScenario_2" name="RunDemoScenario" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_RunInteractiveMenu_3" name="RunInteractiveMenu" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_InteractiveAddAssociate_4" name="InteractiveAddAssociate" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_InteractiveJoinProject_5" name="InteractiveJoinProject" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_InteractiveAssignCourse_6" name="InteractiveAssignCourse" visibility="private" isStatic="true"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Program_InteractiveAddFaculty_7" name="InteractiveAddFaculty" visibility="private" isStatic="true"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="cls_ProjectStatus" name="ProjectStatus">
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="lit_ProjectStatus_Planned" name="Planned"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="lit_ProjectStatus_Active" name="Active"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="lit_ProjectStatus_Completed" name="Completed"/>
+        <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="lit_ProjectStatus_Cancelled" name="Cancelled"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_Project" name="Project">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Project_name" name="name" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Project_start" name="start" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Project_end" name="end" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Project_status" name="status" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_Project_participations" name="participations" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_Project_0" name="Project" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_AddParticipation_1" name="AddParticipation" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_StartProject_2" name="StartProject" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_CompleteProject_3" name="CompleteProject" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_CancelProject_4" name="CancelProject" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_GetTotalHours_5" name="GetTotalHours" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_Project_GetParticipations_6" name="GetParticipations" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_ResearchAssociate" name="ResearchAssociate">
+        <generalization xmi:type="uml:Generalization" xmi:id="gen_ResearchAssociate_Employee" general="cls_Employee"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ResearchAssociate_fieldOfStudy" name="fieldOfStudy" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ResearchAssociate_institutes" name="institutes" visibility="private"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_ResearchAssociate_participations" name="participations" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_ResearchAssociate_0" name="ResearchAssociate" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_GetRole_1" name="GetRole" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_GetInfo_2" name="GetInfo" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_AttachToInstitute_3" name="AttachToInstitute" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_GetInstitutes_4" name="GetInstitutes" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_JoinProject_5" name="JoinProject" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_GetParticipations_6" name="GetParticipations" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_ResearchAssociate_GetTotalProjectHours_7" name="GetTotalProjectHours" visibility="public"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="cls_University" name="University">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_University_name" name="name" visibility="public"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="attr_University_faculties" name="faculties" visibility="private"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_University_University_0" name="University" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_University_AddFaculty_1" name="AddFaculty" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_University_FindFaculty_2" name="FindFaculty" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_University_GetFaculties_3" name="GetFaculties" visibility="public"/>
+        <ownedOperation xmi:type="uml:Operation" xmi:id="op_University_PrintStructure_4" name="PrintStructure" visibility="public"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="pkg_usecases" name="UseCases">
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc1" name="Управление структурой университета"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc2" name="Учет научно-педагогических сотрудников"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc3" name="Прикрепление научного сотрудника к кафедре"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc4" name="Управление научными проектами"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc5" name="Назначение научного сотрудника на проект"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc6" name="Назначение преподавателя на учебный курс"/>
+      <packagedElement xmi:type="uml:UseCase" xmi:id="uc7" name="Формирование отчета по кафедре и нагрузке"/>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>

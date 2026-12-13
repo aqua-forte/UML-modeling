@@ -1,0 +1,84 @@
+<svg width="1120" height="740" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="arrow-open" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M0,1 L10,5 L0,9 Z" fill="#1e293b"></path>
+  </marker>
+  <marker id="arrow-gen" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+    <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"></path>
+  </marker>
+  <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"></path>
+  </marker>
+  <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="110%">
+    <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"></feDropShadow>
+  </filter>
+</defs>
+
+<rect width="1120" height="740" fill="#ffffff"></rect>
+<text x="560" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Диаграмма прецедентов (Use Case Diagram) — Шаг 8</text>
+<rect x="270" y="55" width="580" height="655" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="2"></rect>
+<text x="560" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">Университетская информационная система</text>
+<circle cx="110" cy="140" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2"></circle>
+<line x1="110" y1="154" x2="110" y2="186" stroke="#1e293b" stroke-width="2"></line>
+<line x1="90" y1="166" x2="130" y2="166" stroke="#1e293b" stroke-width="2"></line>
+<line x1="110" y1="186" x2="94" y2="210" stroke="#1e293b" stroke-width="2"></line>
+<line x1="110" y1="186" x2="126" y2="210" stroke="#1e293b" stroke-width="2"></line>
+<text x="110" y="230" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Администратор (Деканат)</text>
+<circle cx="110" cy="440" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2"></circle>
+<line x1="110" y1="454" x2="110" y2="486" stroke="#1e293b" stroke-width="2"></line>
+<line x1="90" y1="466" x2="130" y2="466" stroke="#1e293b" stroke-width="2"></line>
+<line x1="110" y1="486" x2="94" y2="510" stroke="#1e293b" stroke-width="2"></line>
+<line x1="110" y1="486" x2="126" y2="510" stroke="#1e293b" stroke-width="2"></line>
+<text x="110" y="530" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Декан факультета</text>
+<circle cx="1005" cy="240" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2"></circle>
+<line x1="1005" y1="254" x2="1005" y2="286" stroke="#1e293b" stroke-width="2"></line>
+<line x1="985" y1="266" x2="1025" y2="266" stroke="#1e293b" stroke-width="2"></line>
+<line x1="1005" y1="286" x2="989" y2="310" stroke="#1e293b" stroke-width="2"></line>
+<line x1="1005" y1="286" x2="1021" y2="310" stroke="#1e293b" stroke-width="2"></line>
+<text x="1005" y="330" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Научный сотрудник</text>
+<circle cx="1005" cy="520" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2"></circle>
+<line x1="1005" y1="534" x2="1005" y2="566" stroke="#1e293b" stroke-width="2"></line>
+<line x1="985" y1="546" x2="1025" y2="546" stroke="#1e293b" stroke-width="2"></line>
+<line x1="1005" y1="566" x2="989" y2="590" stroke="#1e293b" stroke-width="2"></line>
+<line x1="1005" y1="566" x2="1021" y2="590" stroke="#1e293b" stroke-width="2"></line>
+<text x="1005" y="610" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Преподаватель</text>
+<line x1="1005" y1="500" x2="1005" y2="345" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-gen)"></line>
+<line x1="145" y1="168" x2="350" y2="140" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="168" x2="350" y2="225" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="168" x2="350" y2="310" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="168" x2="350" y2="395" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="470" x2="350" y2="310" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="470" x2="350" y2="480" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="470" x2="350" y2="565" stroke="#334155" stroke-width="1.5"></line>
+<line x1="145" y1="470" x2="350" y2="650" stroke="#334155" stroke-width="1.5"></line>
+<line x1="970" y1="268" x2="770" y2="480" stroke="#334155" stroke-width="1.5"></line>
+<line x1="970" y1="268" x2="770" y2="650" stroke="#334155" stroke-width="1.5"></line>
+<line x1="970" y1="555" x2="770" y2="565" stroke="#334155" stroke-width="1.5"></line>
+<ellipse cx="560" cy="140" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="136" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC1: Управление структурой</text>
+<text x="560" y="153" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">университета (факультеты, кафедры)</text>
+<ellipse cx="560" cy="225" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="221" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC2: Учет научно-педагогических</text>
+<text x="560" y="238" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">сотрудников (Employee.counter)</text>
+<ellipse cx="560" cy="310" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="306" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC3: Прикрепление научного</text>
+<text x="560" y="323" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">сотрудника к кафедре</text>
+<ellipse cx="560" cy="395" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="391" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC4: Управление жизненным циклом</text>
+<text x="560" y="408" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">научного проекта</text>
+<ellipse cx="560" cy="480" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="476" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC5: Назначение научного</text>
+<text x="560" y="493" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">сотрудника на проект</text>
+<ellipse cx="560" cy="565" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="561" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC6: Назначение преподавателя</text>
+<text x="560" y="578" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">на учебный курс</text>
+<ellipse cx="560" cy="650" rx="210" ry="32" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6" filter="url(#card-shadow)"></ellipse>
+<text x="560" y="646" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">UC7: Формирование отчета по</text>
+<text x="560" y="663" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">кафедре, проектам и нагрузке</text>
+</svg>

@@ -1,0 +1,178 @@
+<svg width="1280" height="920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="arrow-open" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M0,1 L10,5 L0,9 Z" fill="#1e293b"></path>
+  </marker>
+  <marker id="arrow-gen" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+    <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"></path>
+  </marker>
+  <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"></path>
+  </marker>
+  <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="110%">
+    <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"></feDropShadow>
+  </filter>
+</defs>
+
+<rect width="1280" height="920" fill="#ffffff"></rect>
+<text x="640" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Диаграмма классов доменной модели — «Университетская информационная система» (Шаги 1–4)</text>
+<line x1="470" y1="145" x2="630" y2="145" stroke="#1e293b" stroke-width="1.6"></line>
+<text x="480" y="138" font-size="11.5" fill="#0f172a">1</text>
+<text x="480" y="162" font-size="11.5" fill="#0f172a">+dean</text>
+<text x="530" y="138" font-size="12" font-weight="600" fill="#0f172a">leads ▶</text>
+<text x="600" y="138" font-size="11.5" fill="#0f172a">0..1</text>
+<line x1="980" y1="145" x2="880" y2="145" stroke="#1e293b" stroke-width="1.6" marker-start="url(#comp-start)"></line>
+<text x="955" y="136" font-size="11.5" fill="#0f172a">1</text>
+<text x="890" y="136" font-size="11.5" fill="#0f172a">1..*</text>
+<line x1="780" y1="227" x2="780" y2="340" stroke="#1e293b" stroke-width="1.6" marker-start="url(#comp-start)"></line>
+<text x="792" y="252" font-size="11.5" fill="#0f172a">1</text>
+<text x="792" y="330" font-size="11.5" fill="#0f172a">1..*</text>
+<polyline points="145,355 145,295 270,295 270,235" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-gen)"></polyline>
+<polyline points="420,340 420,295 370,295 370,235" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-gen)"></polyline>
+<line x1="445" y1="605" x2="445" y2="516" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-gen)"></line>
+<line x1="690" y1="415" x2="590" y2="415" stroke="#1e293b" stroke-width="1.6" marker-start="url(#agg-start)"></line>
+<text x="660" y="405" font-size="11.5" fill="#0f172a">1..*</text>
+<text x="600" y="405" font-size="11.5" fill="#0f172a">1..*</text>
+<line x1="590" y1="490" x2="950" y2="710" stroke="#1e293b" stroke-width="1.6"></line>
+<text x="603" y="485" font-size="11.5" fill="#0f172a">1..*</text>
+<text x="915" y="685" font-size="11.5" fill="#0f172a">0..*</text>
+<line x1="770" y1="600" x2="770" y2="667" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4"></line>
+<line x1="1132" y1="625" x2="1132" y2="471" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-open)"></line>
+<line x1="320" y1="705" x2="250" y2="705" stroke="#1e293b" stroke-width="1.6"></line>
+<text x="292" y="696" font-size="11.5" fill="#0f172a">1..*</text>
+<text x="257" y="696" font-size="11.5" fill="#0f172a">1..*</text>
+<text x="260" y="725" font-size="11.5" font-weight="600" fill="#0f172a">◄ teaches</text>
+<g filter="url(#card-shadow)">
+<rect x="180" y="65" width="290" height="208" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="180" y="65" width="290" height="44" rx="3" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="325.0" y="81" text-anchor="middle" font-size="11" font-style="italic" fill="#334155">{abstract}</text>
+<text x="325.0" y="99" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Employee</text>
+<text x="190" y="125" font-size="11.5" fill="#1e293b">+ ssNo : int</text>
+<text x="190" y="143" font-size="11.5" fill="#1e293b">+ name : String</text>
+<text x="190" y="161" font-size="11.5" fill="#1e293b">+ email : String</text>
+<text x="190" y="179" font-size="11.5" fill="#1e293b" text-decoration="underline">+ counter : int</text>
+<line x1="180" y1="191" x2="470" y2="191" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="190" y="207" font-size="11.2" fill="#0f172a"># Employee(ssNo, name, email)</text>
+<text x="190" y="225" font-size="11.2" fill="#0f172a" text-decoration="underline">+ GetTotalEmployeesCount() : int</text>
+<text x="190" y="243" font-size="11.2" fill="#0f172a">+ GetInfo() : String</text>
+<text x="190" y="261" font-size="11.2" fill="#0f172a" font-style="italic">+ GetRole() : String</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="630" y="75" width="250" height="158" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="630" y="75" width="250" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="755.0" y="95" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Faculty</text>
+<text x="640" y="121" font-size="11.5" fill="#1e293b">+ name : String</text>
+<text x="640" y="139" font-size="11.5" fill="#1e293b">+ dean : Employee</text>
+<line x1="630" y1="151" x2="880" y2="151" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="640" y="167" font-size="11.2" fill="#0f172a">+ Faculty(name, dean)</text>
+<text x="640" y="185" font-size="11.2" fill="#0f172a">+ SetDean(newDean) : void</text>
+<text x="640" y="203" font-size="11.2" fill="#0f172a">+ CreateInstitute(name, addr) : Institute</text>
+<text x="640" y="221" font-size="11.2" fill="#0f172a">+ PrintFacultyReport() : void</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="980" y="75" width="255" height="140" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="980" y="75" width="255" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="1107.5" y="95" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">University</text>
+<text x="990" y="121" font-size="11.5" fill="#1e293b">+ name : String</text>
+<line x1="980" y1="133" x2="1235" y2="133" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="990" y="149" font-size="11.2" fill="#0f172a">+ University(name)</text>
+<text x="990" y="167" font-size="11.2" fill="#0f172a">+ AddFaculty(faculty) : void</text>
+<text x="990" y="185" font-size="11.2" fill="#0f172a">+ FindFaculty(name) : Faculty</text>
+<text x="990" y="203" font-size="11.2" fill="#0f172a">+ PrintStructure() : void</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="30" y="355" width="235" height="108" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="30" y="355" width="235" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="147.5" y="375" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">AdministrativeEmployee</text>
+<line x1="30" y1="399" x2="265" y2="399" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="40" y="415" font-size="11.2" fill="#0f172a">+ AdministrativeEmployee(...)</text>
+<text x="40" y="433" font-size="11.2" fill="#0f172a">+ GetRole() : String</text>
+<text x="40" y="451" font-size="11.2" fill="#0f172a">+ PerformAdminDuty(task) : void</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="300" y="340" width="290" height="158" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="300" y="340" width="290" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="445.0" y="360" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">ResearchAssociate</text>
+<text x="310" y="386" font-size="11.5" fill="#1e293b">+ fieldOfStudy : String</text>
+<line x1="300" y1="398" x2="590" y2="398" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="310" y="414" font-size="11.2" fill="#0f172a">+ ResearchAssociate(...)</text>
+<text x="310" y="432" font-size="11.2" fill="#0f172a">+ GetRole() : String</text>
+<text x="310" y="450" font-size="11.2" fill="#0f172a">+ AttachToInstitute(inst) : void</text>
+<text x="310" y="468" font-size="11.2" fill="#0f172a">+ JoinProject(proj, hours) : Participation</text>
+<text x="310" y="486" font-size="11.2" fill="#0f172a">+ GetTotalProjectHours() : int</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="690" y="340" width="260" height="140" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="690" y="340" width="260" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="820.0" y="360" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Institute</text>
+<text x="700" y="386" font-size="11.5" fill="#1e293b">+ name : String</text>
+<text x="700" y="404" font-size="11.5" fill="#1e293b">+ address : String</text>
+<line x1="690" y1="416" x2="950" y2="416" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="700" y="432" font-size="11.2" fill="#0f172a">+ Institute(name, address)</text>
+<text x="700" y="450" font-size="11.2" fill="#0f172a">+ AddResearchAssociate(ra) : void</text>
+<text x="700" y="468" font-size="11.2" fill="#0f172a">+ FindAssociateBySsNo(ssNo) : RA</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="1040" y="345" width="185" height="126" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="1040" y="345" width="185" height="44" rx="3" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="1132.5" y="361" text-anchor="middle" font-size="11" font-style="italic" fill="#334155">«enumeration»</text>
+<text x="1132.5" y="379" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">ProjectStatus</text>
+<text x="1050" y="405" font-size="11.5" fill="#1e293b">Planned</text>
+<text x="1050" y="423" font-size="11.5" fill="#1e293b">Active</text>
+<text x="1050" y="441" font-size="11.5" fill="#1e293b">Completed</text>
+<text x="1050" y="459" font-size="11.5" fill="#1e293b">Cancelled</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="320" y="605" width="255" height="144" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="320" y="605" width="255" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="447.5" y="625" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Lecturer</text>
+<line x1="320" y1="649" x2="575" y2="649" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="330" y="665" font-size="11.2" fill="#0f172a">+ Lecturer(...)</text>
+<text x="330" y="683" font-size="11.2" fill="#0f172a">+ GetRole() : String</text>
+<text x="330" y="701" font-size="11.2" fill="#0f172a">+ AssignCourse(course) : void</text>
+<text x="330" y="719" font-size="11.2" fill="#0f172a">+ RemoveCourse(course) : void</text>
+<text x="330" y="737" font-size="11.2" fill="#0f172a">+ GetTeachingLoadHours() : float</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="650" y="565" width="235" height="104" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="650" y="565" width="235" height="30" rx="3" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="767.5" y="585" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Participation</text>
+<text x="660" y="611" font-size="11.5" fill="#1e293b">+ hours : int</text>
+<line x1="650" y1="623" x2="885" y2="623" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="660" y="639" font-size="11.2" fill="#0f172a">+ Participation(ra, proj, hours)</text>
+<text x="660" y="657" font-size="11.2" fill="#0f172a">+ UpdateHours(newHours) : void</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="950" y="625" width="270" height="212" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="950" y="625" width="270" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="1085.0" y="645" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Project</text>
+<text x="960" y="671" font-size="11.5" fill="#1e293b">+ name : String</text>
+<text x="960" y="689" font-size="11.5" fill="#1e293b">+ start : Date</text>
+<text x="960" y="707" font-size="11.5" fill="#1e293b">+ end : Date</text>
+<text x="960" y="725" font-size="11.5" fill="#1e293b">+ status : ProjectStatus</text>
+<line x1="950" y1="737" x2="1220" y2="737" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="960" y="753" font-size="11.2" fill="#0f172a">+ Project(name, start, end)</text>
+<text x="960" y="771" font-size="11.2" fill="#0f172a">+ AddParticipation(p) : void</text>
+<text x="960" y="789" font-size="11.2" fill="#0f172a">+ StartProject() : void</text>
+<text x="960" y="807" font-size="11.2" fill="#0f172a">+ CompleteProject() : void</text>
+<text x="960" y="825" font-size="11.2" fill="#0f172a">+ CancelProject() : void</text>
+</g>
+<g filter="url(#card-shadow)">
+<rect x="30" y="635" width="220" height="158" rx="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"></rect>
+<rect x="30" y="635" width="220" height="30" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="140.0" y="655" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Course</text>
+<text x="40" y="681" font-size="11.5" fill="#1e293b">+ id : int</text>
+<text x="40" y="699" font-size="11.5" fill="#1e293b">+ name : String</text>
+<text x="40" y="717" font-size="11.5" fill="#1e293b">+ hours : float</text>
+<line x1="30" y1="729" x2="250" y2="729" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="40" y="745" font-size="11.2" fill="#0f172a">+ Course(id, name, hours)</text>
+<text x="40" y="763" font-size="11.2" fill="#0f172a">+ AddLecturer(lect) : void</text>
+<text x="40" y="781" font-size="11.2" fill="#0f172a">+ GetLecturers() : List&lt;Lecturer&gt;</text>
+</g>
+</svg>

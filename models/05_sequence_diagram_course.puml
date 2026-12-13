@@ -1,0 +1,27 @@
+@startuml
+title Sequence Diagram - UC6 & UC7: Назначение преподавателя на учебный курс
+autonumber
+actor "dean: Employee" as Dean
+participant "f: Faculty" as F
+participant "lect: Lecturer" as L
+participant "course: Course" as C
+
+Dean -> L : AssignCourse(course)
+activate L
+L -> C : AddLecturer(lect)
+activate C
+C --> L : void
+deactivate C
+L --> Dean : void
+deactivate L
+
+Dean -> L : GetTeachingLoadHours()
+activate L
+L --> Dean : weeklyHours
+deactivate L
+
+Dean -> F : PrintFacultyReport()
+activate F
+F --> Dean : report output
+deactivate F
+@enduml

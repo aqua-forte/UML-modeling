@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+title Use Case Diagram - Университетская информационная система
+actor "Администратор (Деканат)" as Admin
+actor "Декан факультета" as Dean
+actor "Научный сотрудник" as RA
+actor "Преподаватель" as Lect
+RA <|-- Lect
+
+rectangle "Университетская информационная система" {
+  usecase "UC1: Управление структурой\nуниверситета (факультеты, кафедры)" as UC1
+  usecase "UC2: Учет научно-педагогических\nсотрудников" as UC2
+  usecase "UC3: Прикрепление научного\nсотрудника к кафедре" as UC3
+  usecase "UC4: Управление жизненным\nциклом научного проекта" as UC4
+  usecase "UC5: Назначение научного\nсотрудника на проект" as UC5
+  usecase "UC6: Назначение преподавателя\nна учебный курс" as UC6
+  usecase "UC7: Формирование отчета по\nкафедре, проектам и нагрузке" as UC7
+}
+
+Admin --> UC1
+Admin --> UC2
+Admin --> UC3
+Admin --> UC4
+Dean --> UC3
+Dean --> UC5
+Dean --> UC6
+Dean --> UC7
+RA --> UC5
+RA --> UC7
+Lect --> UC6
+@enduml

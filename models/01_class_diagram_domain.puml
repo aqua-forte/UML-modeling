@@ -1,0 +1,102 @@
+@startuml
+title Domain Class Diagram - University Information System (Steps 1-4)
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+
+abstract class Employee {
+  + {static} counter : int
+  + ssNo : int
+  + name : string
+  + email : string
+  # Employee(ssNo: int, name: string, email: string)
+  + {static} GetTotalEmployeesCount() : int
+  + GetInfo() : string
+  + {abstract} GetRole() : string
+}
+
+class AdministrativeEmployee {
+  + AdministrativeEmployee(ssNo: int, name: string, email: string)
+  + GetRole() : string
+  + PerformAdminDuty(task: string) : void
+}
+
+class ResearchAssociate {
+  + fieldOfStudy : string
+  + ResearchAssociate(ssNo: int, name: string, email: string, fieldOfStudy: string)
+  + GetRole() : string
+  + AttachToInstitute(institute: Institute) : void
+  + JoinProject(project: Project, hours: int) : Participation
+  + GetTotalProjectHours() : int
+}
+
+class Lecturer {
+  + Lecturer(ssNo: int, name: string, email: string, fieldOfStudy: string)
+  + GetRole() : string
+  + AssignCourse(course: Course) : void
+  + RemoveCourse(course: Course) : void
+  + GetTeachingLoadHours() : float
+}
+
+class University {
+  + name : string
+  + University(name: string)
+  + AddFaculty(faculty: Faculty) : void
+  + FindFaculty(facultyName: string) : Faculty
+  + PrintStructure() : void
+}
+
+class Faculty {
+  + name : string
+  + Faculty(name: string, dean: Employee)
+  + SetDean(newDean: Employee) : void
+  + CreateInstitute(instituteName: string, address: string) : Institute
+  + PrintFacultyReport() : void
+}
+
+class Institute {
+  + name : string
+  + address : string
+  + Institute(name: string, address: string)
+  + AddResearchAssociate(associate: ResearchAssociate) : void
+  + FindAssociateBySsNo(ssNo: int) : ResearchAssociate
+}
+
+class Project {
+  + name : string
+  + start : Date
+  + end : Date
+  + status : ProjectStatus
+  + Project(name: string, start: Date, end: Date)
+  + AddParticipation(participation: Participation) : void
+  + StartProject() : void
+  + CompleteProject() : void
+  + CancelProject() : void
+}
+
+class Participation {
+  + hours : int
+  + Participation(associate: ResearchAssociate, project: Project, hours: int)
+  + UpdateHours(newHours: int) : void
+}
+
+class Course {
+  + id : int
+  + name : string
+  + hours : float
+  + Course(id: int, name: string, hours: float)
+  + AddLecturer(lecturer: Lecturer) : void
+  + GetLecturers() : List<Lecturer>
+}
+
+Employee <|-- AdministrativeEmployee
+Employee <|-- ResearchAssociate
+ResearchAssociate <|-- Lecturer
+
+University "1" *-- "1..*" Faculty
+Employee "1" -- "0..1" Faculty : +dean leads >
+Faculty "1" *-- "1..*" Institute
+Institute "1..*" o-- "1..*" ResearchAssociate
+ResearchAssociate "1..*" -- "0..*" Project
+(ResearchAssociate, Project) .. Participation
+Lecturer "1..*" -- "1..*" Course : teaches >
+@enduml

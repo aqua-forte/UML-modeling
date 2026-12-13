@@ -1,0 +1,60 @@
+<svg width="1040" height="560" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="arrow-open" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M0,1 L10,5 L0,9 Z" fill="#1e293b"></path>
+  </marker>
+  <marker id="arrow-gen" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+    <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"></path>
+  </marker>
+  <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"></path>
+  </marker>
+  <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="110%">
+    <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"></feDropShadow>
+  </filter>
+</defs>
+
+<rect width="1040" height="560" fill="#ffffff"></rect>
+<text x="520" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Диаграмма состояний (State Machine) — UC4: Жизненный цикл объекта Project</text>
+<circle cx="70" cy="180" r="12" fill="#0f172a"></circle>
+<line x1="82" y1="180" x2="180" y2="180" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></line>
+<text x="131" y="168" text-anchor="middle" font-size="10.5" fill="#1e293b">Project(...)</text>
+<rect x="180" y="145" width="200" height="70" rx="14" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8" filter="url(#card-shadow)"></rect>
+<line x1="180" y1="175" x2="380" y2="175" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="280.0" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Planned (Запланирован)</text>
+<text x="280.0" y="195" text-anchor="middle" font-size="11" fill="#334155">status = ProjectStatus.Planned</text>
+<rect x="540" y="145" width="220" height="70" rx="14" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8" filter="url(#card-shadow)"></rect>
+<line x1="540" y1="175" x2="760" y2="175" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="650.0" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Active (Активен)</text>
+<text x="650.0" y="195" text-anchor="middle" font-size="11" fill="#334155">status = ProjectStatus.Active</text>
+<rect x="540" y="355" width="220" height="70" rx="14" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8" filter="url(#card-shadow)"></rect>
+<line x1="540" y1="385" x2="760" y2="385" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="650.0" y="375" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Completed (Завершен)</text>
+<text x="650.0" y="405" text-anchor="middle" font-size="11" fill="#334155">status = ProjectStatus.Completed</text>
+<rect x="180" y="355" width="200" height="70" rx="14" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8" filter="url(#card-shadow)"></rect>
+<line x1="180" y1="385" x2="380" y2="385" stroke="#1e293b" stroke-width="1.2"></line>
+<text x="280.0" y="375" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Cancelled (Отменен)</text>
+<text x="280.0" y="405" text-anchor="middle" font-size="11" fill="#334155">status = ProjectStatus.Cancelled</text>
+<line x1="380" y1="180" x2="540" y2="180" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></line>
+<text x="460" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">StartProject()</text>
+<text x="460" y="174" text-anchor="middle" font-size="10" fill="#475569">[participations.Count &gt; 0]</text>
+<path d="M 600,145 C 600,90 700,90 700,145" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrow-open)"></path>
+<text x="650" y="84" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">AddParticipation(part) / JoinProject(proj, hours)</text>
+<line x1="650" y1="215" x2="650" y2="355" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></line>
+<text x="660" y="290" font-size="11" font-weight="600" fill="#0f172a">CompleteProject()</text>
+<line x1="280" y1="215" x2="280" y2="355" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></line>
+<text x="270" y="290" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">CancelProject()</text>
+<line x1="540" y1="205" x2="380" y2="365" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></line>
+<rect x="415" y="274" width="96" height="18" fill="#ffffff" opacity="0.95"></rect>
+<text x="463" y="287" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">CancelProject()</text>
+<circle cx="460" cy="495" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"></circle>
+<circle cx="460" cy="495" r="9" fill="#0f172a"></circle>
+<polyline points="280,425 280,495 446,495" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></polyline>
+<polyline points="650,425 650,495 474,495" fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-open)"></polyline>
+</svg>

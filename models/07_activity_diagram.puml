@@ -1,0 +1,26 @@
+@startuml
+title Activity Diagram - UC3 & UC5: Регистрация НПС и распределение нагрузки
+|Администратор (Деканат)|
+start
+:Ввод данных сотрудника (ssNo, name, email, fieldOfStudy);
+if (Является преподавателем?) then (да)
+  |Университетская ИС|
+  :Создать объект Lecturer;
+else (нет)
+  :Создать объект ResearchAssociate;
+endif
+:Прикрепить к кафедре AttachToInstitute(institute);
+if (Назначить учебный курс?) then (да)
+  |Администратор (Деканат)|
+  :Выбрать курс Course;
+  |Университетская ИС|
+  :Назначить курс AssignCourse(course);
+endif
+|Администратор (Деканат)|
+:Выбрать проект Project и часы участия;
+|Университетская ИС|
+:Создать связь Participation через JoinProject(project, hours);
+:Активировать проект StartProject();
+:Сформировать отчет PrintStructure();
+stop
+@enduml

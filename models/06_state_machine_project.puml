@@ -1,0 +1,11 @@
+@startuml
+title State Machine Diagram - UC4: Жизненный цикл научного проекта (Project)
+[*] --> Planned : Project(name, start, end)
+Planned --> Active : StartProject() [participations.Count > 0]
+Active --> Active : JoinProject(proj, hours) / AddParticipation(part)
+Active --> Completed : CompleteProject()
+Planned --> Cancelled : CancelProject()
+Active --> Cancelled : CancelProject()
+Completed --> [*]
+Cancelled --> [*]
+@enduml

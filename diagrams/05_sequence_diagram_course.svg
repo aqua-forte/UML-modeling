@@ -1,0 +1,69 @@
+<svg width="1100" height="580" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="arrow-open" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+    <path d="M2,2 L10,6 L2,10" fill="none" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="arrow-solid" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M0,1 L10,5 L0,9 Z" fill="#1e293b"></path>
+  </marker>
+  <marker id="arrow-gen" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+    <path d="M1,1 L13,7 L1,13 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"></path>
+  </marker>
+  <marker id="comp-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.2"></path>
+  </marker>
+  <marker id="agg-start" markerWidth="16" markerHeight="12" refX="1" refY="6" orient="auto">
+    <path d="M1,6 L8,1 L15,6 L8,11 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.4"></path>
+  </marker>
+  <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="110%">
+    <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.08"></feDropShadow>
+  </filter>
+</defs>
+
+<rect width="1100" height="580" fill="#ffffff"></rect>
+<text x="550.0" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Диаграмма последовательностей (Sequence) — UC6 &amp; UC7: Назначение курса и отчет факультета</text>
+<circle cx="110.0" cy="77" r="10" fill="#fff" stroke="#1e293b" stroke-width="1.6"></circle>
+<line x1="110.0" y1="87" x2="110.0" y2="105" stroke="#1e293b" stroke-width="1.6"></line>
+<line x1="96.0" y1="95" x2="124.0" y2="95" stroke="#1e293b" stroke-width="1.6"></line>
+<line x1="110.0" y1="105" x2="99.0" y2="119" stroke="#1e293b" stroke-width="1.6"></line>
+<line x1="110.0" y1="105" x2="121.0" y2="119" stroke="#1e293b" stroke-width="1.6"></line>
+<text x="110.0" y="135" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">dean: Employee</text>
+<line x1="110.0" y1="143" x2="110.0" y2="545" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6,5"></line>
+<rect x="329.3333333333333" y="75" width="148" height="38" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="403.3333333333333" y="98" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#0f172a">f: Faculty</text>
+<line x1="403.3333333333333" y1="113" x2="403.3333333333333" y2="545" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6,5"></line>
+<rect x="622.6666666666666" y="75" width="148" height="38" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="696.6666666666666" y="98" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#0f172a">lect: Lecturer</text>
+<line x1="696.6666666666666" y1="113" x2="696.6666666666666" y2="545" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6,5"></line>
+<rect x="916.0" y="75" width="148" height="38" rx="3" fill="#eef2f7" stroke="#1e293b" stroke-width="1.5"></rect>
+<text x="990.0" y="98" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#0f172a">course: Course</text>
+<line x1="990.0" y1="113" x2="990.0" y2="545" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6,5"></line>
+<rect x="691.6666666666666" y="171.0" width="10" height="28.4375" fill="#dbeafe" stroke="#1e293b" stroke-width="1.2"></rect>
+<line x1="110.0" y1="175.0" x2="690.6666666666666" y2="175.0" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"></line>
+<rect x="298.3333333333333" y="156.0" width="210" height="16" fill="#ffffff" opacity="0.95"></rect>
+<text x="403.3333333333333" y="168.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">1. AssignCourse(course)</text>
+<rect x="985.0" y="214.75" width="10" height="28.4375" fill="#dbeafe" stroke="#1e293b" stroke-width="1.2"></rect>
+<line x1="696.6666666666666" y1="218.75" x2="984.0" y2="218.75" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"></line>
+<rect x="738.3333333333333" y="199.75" width="210" height="16" fill="#ffffff" opacity="0.95"></rect>
+<text x="843.3333333333333" y="211.75" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">2. AddLecturer(lect)</text>
+<line x1="990.0" y1="262.5" x2="702.6666666666666" y2="262.5" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-open)"></line>
+<rect x="773.3333333333333" y="245.5" width="140" height="14" fill="#ffffff" opacity="0.95"></rect>
+<text x="843.3333333333333" y="256.5" text-anchor="middle" font-size="10.5" fill="#475569">void</text>
+<line x1="696.6666666666666" y1="306.25" x2="116.0" y2="306.25" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-open)"></line>
+<rect x="333.3333333333333" y="289.25" width="140" height="14" fill="#ffffff" opacity="0.95"></rect>
+<text x="403.3333333333333" y="300.25" text-anchor="middle" font-size="10.5" fill="#475569">void</text>
+<rect x="691.6666666666666" y="346.0" width="10" height="28.4375" fill="#dbeafe" stroke="#1e293b" stroke-width="1.2"></rect>
+<line x1="110.0" y1="350.0" x2="690.6666666666666" y2="350.0" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"></line>
+<rect x="298.3333333333333" y="331.0" width="210" height="16" fill="#ffffff" opacity="0.95"></rect>
+<text x="403.3333333333333" y="343.0" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">3. GetTeachingLoadHours()</text>
+<line x1="696.6666666666666" y1="393.75" x2="116.0" y2="393.75" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-open)"></line>
+<rect x="333.3333333333333" y="376.75" width="140" height="14" fill="#ffffff" opacity="0.95"></rect>
+<text x="403.3333333333333" y="387.75" text-anchor="middle" font-size="10.5" fill="#475569">return weeklyHours</text>
+<rect x="398.3333333333333" y="433.5" width="10" height="28.4375" fill="#dbeafe" stroke="#1e293b" stroke-width="1.2"></rect>
+<line x1="110.0" y1="437.5" x2="397.3333333333333" y2="437.5" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"></line>
+<rect x="151.66666666666663" y="418.5" width="210" height="16" fill="#ffffff" opacity="0.95"></rect>
+<text x="256.66666666666663" y="430.5" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">4. PrintFacultyReport()</text>
+<line x1="403.3333333333333" y1="481.25" x2="116.0" y2="481.25" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-open)"></line>
+<rect x="186.66666666666663" y="464.25" width="140" height="14" fill="#ffffff" opacity="0.95"></rect>
+<text x="256.66666666666663" y="475.25" text-anchor="middle" font-size="10.5" fill="#475569">report output</text>
+</svg>

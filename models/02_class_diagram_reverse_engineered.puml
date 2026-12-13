@@ -1,0 +1,149 @@
+@startuml
+title Reverse-Engineered Class Diagram (Generated from C# Source Code)
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam roundcorner 6
+
+class AdministrativeEmployee {
+  + AdministrativeEmployee(int ssNo, string name, string email)
+  + GetRole() : string
+  + PerformAdminDuty(string task) : void
+}
+
+class Course {
+  + id : int
+  + name : string
+  + hours : float
+  - lecturers : List<Lecturer>
+  + Course(int id, string name, float hours)
+  + AddLecturer(Lecturer lecturer) : void
+  + GetLecturers() : List<Lecturer>
+}
+
+abstract class Employee {
+  + ssNo : int
+  + name : string
+  + email : string
+  + {static} counter : int
+  # Employee(int ssNo, string name, string email)
+  + {static} GetTotalEmployeesCount() : int
+  + GetInfo() : string
+  + {abstract} GetRole() : string
+  + ToString() : string
+}
+
+class Faculty {
+  + name : string
+  + dean : Employee
+  - institutes : List<Institute>
+  + Faculty(string name, Employee dean)
+  + SetDean(Employee newDean) : void
+  + CreateInstitute(string instituteName, string address) : Institute
+  + GetInstitutes() : List<Institute>
+  + PrintFacultyReport() : void
+}
+
+class Institute {
+  + name : string
+  + address : string
+  - researchAssociates : List<ResearchAssociate>
+  + Institute(string name, string address)
+  + AddResearchAssociate(ResearchAssociate associate) : void
+  + FindAssociateBySsNo(int ssNo) : ResearchAssociate
+  + GetResearchAssociates() : List<ResearchAssociate>
+}
+
+class Lecturer {
+  - courses : List<Course>
+  + Lecturer(int ssNo, string name, string email, string fieldOfStudy)
+  + GetRole() : string
+  + AssignCourse(Course course) : void
+  + RemoveCourse(Course course) : void
+  + GetCourses() : List<Course>
+  + GetTeachingLoadHours() : float
+}
+
+class Participation {
+  + hours : int
+  + associate : ResearchAssociate
+  + project : Project
+  + Participation(ResearchAssociate associate, Project project, int hours)
+  + UpdateHours(int newHours) : void
+}
+
+class Program {
+  - {static} university : University
+  - {static} allAssociates : List<ResearchAssociate>
+  - {static} allProjects : List<Project>
+  - {static} allCourses : List<Course>
+  + {static} Main(string[] args) : void
+  - {static} SeedInitialData() : void
+  - {static} RunDemoScenario() : void
+  - {static} RunInteractiveMenu() : void
+  - {static} InteractiveAddAssociate() : void
+  - {static} InteractiveJoinProject() : void
+  - {static} InteractiveAssignCourse() : void
+  - {static} InteractiveAddFaculty() : void
+}
+
+enum ProjectStatus {
+  Planned
+  Active
+  Completed
+  Cancelled
+}
+
+class Project {
+  + name : string
+  + start : DateTime
+  + end : DateTime
+  + status : ProjectStatus
+  - participations : List<Participation>
+  + Project(string name, DateTime start, DateTime end)
+  + AddParticipation(Participation participation) : void
+  + StartProject() : void
+  + CompleteProject() : void
+  + CancelProject() : void
+  + GetTotalHours() : int
+  + GetParticipations() : List<Participation>
+}
+
+class ResearchAssociate {
+  + fieldOfStudy : string
+  - institutes : List<Institute>
+  - participations : List<Participation>
+  + ResearchAssociate(int ssNo, string name, string email, string fieldOfStudy)
+  + GetRole() : string
+  + GetInfo() : string
+  + AttachToInstitute(Institute institute) : void
+  + GetInstitutes() : List<Institute>
+  + JoinProject(Project project, int hours) : Participation
+  + GetParticipations() : List<Participation>
+  + GetTotalProjectHours() : int
+}
+
+class University {
+  + name : string
+  - faculties : List<Faculty>
+  + University(string name)
+  + AddFaculty(Faculty faculty) : void
+  + FindFaculty(string facultyName) : Faculty
+  + GetFaculties() : List<Faculty>
+  + PrintStructure() : void
+}
+
+' Generalization (Inheritance)
+Employee <|-- AdministrativeEmployee
+ResearchAssociate <|-- Lecturer
+Employee <|-- ResearchAssociate
+
+' Structural Relationships (Composition, Aggregation, Associations)
+University "1" *-- "1..*" Faculty : faculties
+Faculty "1" *-- "1..*" Institute : institutes
+Employee "1" -- "0..1" Faculty : +dean leads >
+Institute "1..*" o-- "1..*" ResearchAssociate : researchAssociates
+ResearchAssociate "1..*" -- "0..*" Project
+(ResearchAssociate, Project) .. Participation
+Lecturer "1..*" -- "1..*" Course : teaches >
+Project --> ProjectStatus : status
+@enduml

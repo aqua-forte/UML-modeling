@@ -1,0 +1,47 @@
+@startuml
+title Sequence Diagram - UC5: Назначение научного сотрудника на проект
+autonumber
+actor "Admin: AdministrativeEmployee" as Admin
+participant "u: University" as U
+participant "f: Faculty" as F
+participant "inst: Institute" as I
+participant "ra: ResearchAssociate" as RA
+participant "proj: Project" as P
+participant "part: Participation" as Part
+
+Admin -> U : FindFaculty(facultyName)
+activate U
+U --> Admin : f
+deactivate U
+
+Admin -> F : GetInstitutes()
+activate F
+F --> Admin : institutes
+deactivate F
+
+Admin -> I : FindAssociateBySsNo(ssNo)
+activate I
+I --> Admin : ra
+deactivate I
+
+Admin -> RA : JoinProject(proj, hours)
+activate RA
+create Part
+RA -> Part : Participation(ra, proj, hours)
+RA -> P : AddParticipation(part)
+activate P
+P --> RA : void
+deactivate P
+RA --> Admin : part
+deactivate RA
+
+Admin -> P : StartProject()
+activate P
+P --> Admin : void
+deactivate P
+
+Admin -> RA : GetTotalProjectHours()
+activate RA
+RA --> Admin : totalHours
+deactivate RA
+@enduml

@@ -1,0 +1,908 @@
+[
+  {
+    "kind": "class",
+    "name": "AdministrativeEmployee",
+    "is_abstract": false,
+    "base": "Employee",
+    "file": "AdministrativeEmployee.cs",
+    "fields": [],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "AdministrativeEmployee",
+        "params": "int ssNo, string name, string email",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": true,
+        "return_type": "string",
+        "name": "GetRole",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "PerformAdminDuty",
+        "params": "string task",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Course",
+    "is_abstract": false,
+    "base": null,
+    "file": "Course.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "int",
+        "name": "id"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "name"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "float",
+        "name": "hours"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Lecturer>",
+        "name": "lecturers"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Course",
+        "params": "int id, string name, float hours",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "AddLecturer",
+        "params": "Lecturer lecturer",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Lecturer>",
+        "name": "GetLecturers",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Employee",
+    "is_abstract": true,
+    "base": null,
+    "file": "Employee.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "int",
+        "name": "ssNo"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "name"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "email"
+      },
+      {
+        "vis": "+",
+        "static": true,
+        "type": "int",
+        "name": "counter"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "#",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Employee",
+        "params": "int ssNo, string name, string email",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "int",
+        "name": "GetTotalEmployeesCount",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "string",
+        "name": "GetInfo",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": true,
+        "override": false,
+        "return_type": "string",
+        "name": "GetRole",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": true,
+        "return_type": "string",
+        "name": "ToString",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Faculty",
+    "is_abstract": false,
+    "base": null,
+    "file": "Faculty.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "name"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "Employee",
+        "name": "dean"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Institute>",
+        "name": "institutes"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Faculty",
+        "params": "string name, Employee dean",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "SetDean",
+        "params": "Employee newDean",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "Institute",
+        "name": "CreateInstitute",
+        "params": "string instituteName, string address",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Institute>",
+        "name": "GetInstitutes",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "PrintFacultyReport",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Institute",
+    "is_abstract": false,
+    "base": null,
+    "file": "Institute.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "name"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "address"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<ResearchAssociate>",
+        "name": "researchAssociates"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Institute",
+        "params": "string name, string address",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "AddResearchAssociate",
+        "params": "ResearchAssociate associate",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "ResearchAssociate",
+        "name": "FindAssociateBySsNo",
+        "params": "int ssNo",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<ResearchAssociate>",
+        "name": "GetResearchAssociates",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Lecturer",
+    "is_abstract": false,
+    "base": "ResearchAssociate",
+    "file": "Lecturer.cs",
+    "fields": [
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Course>",
+        "name": "courses"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Lecturer",
+        "params": "int ssNo, string name, string email, string fieldOfStudy",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": true,
+        "return_type": "string",
+        "name": "GetRole",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "AssignCourse",
+        "params": "Course course",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "RemoveCourse",
+        "params": "Course course",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Course>",
+        "name": "GetCourses",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "float",
+        "name": "GetTeachingLoadHours",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Participation",
+    "is_abstract": false,
+    "base": null,
+    "file": "Participation.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "int",
+        "name": "hours"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "ResearchAssociate",
+        "name": "associate"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "Project",
+        "name": "project"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Participation",
+        "params": "ResearchAssociate associate, Project project, int hours",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "UpdateHours",
+        "params": "int newHours",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "Program",
+    "is_abstract": false,
+    "base": null,
+    "file": "Program.cs",
+    "fields": [
+      {
+        "vis": "-",
+        "static": true,
+        "type": "University",
+        "name": "university"
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "type": "List<ResearchAssociate>",
+        "name": "allAssociates"
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "type": "List<Project>",
+        "name": "allProjects"
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "type": "List<Course>",
+        "name": "allCourses"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "Main",
+        "params": "string[] args",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "SeedInitialData",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "RunDemoScenario",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "RunInteractiveMenu",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "InteractiveAddAssociate",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "InteractiveJoinProject",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "InteractiveAssignCourse",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "-",
+        "static": true,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "InteractiveAddFaculty",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "enum",
+    "name": "ProjectStatus",
+    "is_abstract": false,
+    "base": null,
+    "file": "Project.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "enum",
+        "name": "Planned"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "enum",
+        "name": "Active"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "enum",
+        "name": "Completed"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "enum",
+        "name": "Cancelled"
+      }
+    ],
+    "methods": []
+  },
+  {
+    "kind": "class",
+    "name": "Project",
+    "is_abstract": false,
+    "base": null,
+    "file": "Project.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "name"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "DateTime",
+        "name": "start"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "DateTime",
+        "name": "end"
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "type": "ProjectStatus",
+        "name": "status"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Participation>",
+        "name": "participations"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "Project",
+        "params": "string name, DateTime start, DateTime end",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "AddParticipation",
+        "params": "Participation participation",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "StartProject",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "CompleteProject",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "CancelProject",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "int",
+        "name": "GetTotalHours",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Participation>",
+        "name": "GetParticipations",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "ResearchAssociate",
+    "is_abstract": false,
+    "base": "Employee",
+    "file": "ResearchAssociate.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "fieldOfStudy"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Institute>",
+        "name": "institutes"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Participation>",
+        "name": "participations"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "ResearchAssociate",
+        "params": "int ssNo, string name, string email, string fieldOfStudy",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": true,
+        "return_type": "string",
+        "name": "GetRole",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": true,
+        "return_type": "string",
+        "name": "GetInfo",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "AttachToInstitute",
+        "params": "Institute institute",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Institute>",
+        "name": "GetInstitutes",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "Participation",
+        "name": "JoinProject",
+        "params": "Project project, int hours",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Participation>",
+        "name": "GetParticipations",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "int",
+        "name": "GetTotalProjectHours",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  },
+  {
+    "kind": "class",
+    "name": "University",
+    "is_abstract": false,
+    "base": null,
+    "file": "University.cs",
+    "fields": [
+      {
+        "vis": "+",
+        "static": false,
+        "type": "string",
+        "name": "name"
+      },
+      {
+        "vis": "-",
+        "static": false,
+        "type": "List<Faculty>",
+        "name": "faculties"
+      }
+    ],
+    "methods": [
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "",
+        "name": "University",
+        "params": "string name",
+        "is_ctor": true
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "AddFaculty",
+        "params": "Faculty faculty",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "Faculty",
+        "name": "FindFaculty",
+        "params": "string facultyName",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "List<Faculty>",
+        "name": "GetFaculties",
+        "params": "",
+        "is_ctor": false
+      },
+      {
+        "vis": "+",
+        "static": false,
+        "abstract": false,
+        "override": false,
+        "return_type": "void",
+        "name": "PrintStructure",
+        "params": "",
+        "is_ctor": false
+      }
+    ]
+  }
+]

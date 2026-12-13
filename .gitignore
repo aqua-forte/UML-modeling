@@ -1,0 +1,5 @@
+bin/
+*.tmp
+__pycache__/
+lab10.pdf
+задание.md
