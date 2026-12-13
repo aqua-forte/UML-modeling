@@ -159,7 +159,7 @@ def build_pdf():
             "и демонстрационного сценария (--demo).",
             s_body
         ),
-        fit_bw_image(os.path.join(BASE_DIR, "screenshots", "compile_and_run.png"), max_h=115 * mm, invert_dark=True),
+        fit_bw_image(os.path.join(BASE_DIR, "screenshots", "compile_and_run.png"), max_h=115 * mm, invert_dark=False),
     ]))
     story.append(PageBreak())
 
